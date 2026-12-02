@@ -16,7 +16,7 @@ Bieżące wydarzenie: webinar **„Zostać, zmienić pracę czy pójść własn�
 ## Stan (16.11.2026)
 - Landing działa na produkcji; **zapis przez API MailerLite** jest włączony i przetestowany (skrypt `api/subscribe.php`).
 - MailerLite uporządkowany: grupa „Zgoda marketingowa”, grupy wydarzeń, standard nazw – [`docs/mailerlite-standard.md`](docs/mailerlite-standard.md).
-- Przed startem promocji zostało: automatyzacja z podziękowaniem, link ClickMeeting w mailach i zaplanowanie przypomnień – lista: [`docs/mailerlite-raport-wdrozenia.md`](docs/mailerlite-raport-wdrozenia.md) (TODO).
+- Przed startem promocji zostało: automatyzacja z podziękowaniem i zaplanowanie przypomnień (link ClickMeeting w K2/K3 wpisany 2.12) – lista: [`docs/mailerlite-raport-wdrozenia.md`](docs/mailerlite-raport-wdrozenia.md) (TODO).
 - Strona ma `noindex` (`site.indexable = false`) do czasu startu promocji.
 
 ## Technologia
