@@ -127,9 +127,9 @@ Formularz MailerLite utworzony przez API na próbę (pusty, nieużyty) – usuni
 | | Kiedy | Temat | Stan |
 |---|---|---|---|
 | A1 | automatyzacja: dołącza do „… - rejestracja” | {$name}, jesteś zapisana! Widzimy się 3 grudnia o 19:00 | treść gotowa (`docs/maile/A1.html`) – automatyzację tworzysz w panelu |
-| K1 | 2.12, ~10:00 | Jutro o 19:00 spotykamy się na webinarze | **szkic kampanii w MailerLite** |
-| K2 | 3.12, ~8:00 | Dziś o 19:00 – Twój link do webinaru | **szkic**; link ClickMeeting `[DO UZUPEŁNIENIA]` |
-| K3 | 3.12, 18:45 | Zaczynamy za 15 minut – dołącz tutaj | **szkic**; link `[DO UZUPEŁNIENIA]` |
+| K1 | 2.12, 17:00 | Jutro o 19:00 spotykamy się na webinarze | **zaplanowana** (bez linku do spotkania – „link wyślę jutro rano”) |
+| K2 | 3.12, ~8:00 | Dziś o 19:00 – Twój link do webinaru | **szkic**; link ClickMeeting wpisany 2.12.2026 |
+| K3 | 3.12, 18:45 | Zaczynamy za 15 minut – dołącz tutaj | **szkic**; link ClickMeeting wpisany 2.12.2026 |
 | K4 | 4.12, ~12:00 | Nagranie webinaru „…” | **szkic**; link do nagrania `[DO UZUPEŁNIENIA]` |
 | A2 | automatyzacja: dołącza do „… - nagranie” | {$name}, oto nagranie webinaru | treść gotowa (`docs/maile/A2.html`) |
 
@@ -141,7 +141,7 @@ Szkice nie są zaplanowane ani wysłane. Automatyzacji z mailami nie da się zbu
 1. ~~**Klucz API na serwerze**~~ – zrobione: `~/integrations-keys/.mailerlite-api-key` (katalog domowy konta, poza `public_html`; sprawdzone – z WWW 404). Skrypt czyta tę ścieżkę.
 2. **Automatyzacja A1** – *Automations → Create → From scratch* → nazwa „2026-12-03 - Zostać… - podziękowanie” → wyzwalacz *When subscriber joins a group* → grupa „2026-12-03 - … - rejestracja” → krok *Email* → temat i treść z `docs/maile/A1.html` (nadawca: Przystań Zmiany Zawodowej, kontakt@przystanzmianyzawodowej.pl) → *Publish*.
 3. **Automatyzacja A2** – jak wyżej, grupa „… - nagranie”, treść `A2.html`; link do nagrania uzupełnić przed 4.12 (włączyć dopiero z linkiem).
-4. **Link ClickMeeting** – wpisać w K2 i K3 (przycisk i tekst), potem **zaplanować** K1–K3 (*Campaigns → Drafts*).
+4. ~~**Link ClickMeeting** – wpisać w K2 i K3~~ – zrobione 2.12.2026 (`https://przystanzmianyzawodowej.clickmeeting.com/webinar`, przycisk i tekst; usunięte żółte podświetlenie); zostaje **zaplanowanie** K2–K3 (*Campaigns → Drafts*).
 5. **Test**: zapis na swój adres na https://przystanzmianyzawodowej.pl/webinar/ → przychodzi A1? → kontakt ma grupy i pola? → usuń testowy kontakt.
 
 ### E-book
